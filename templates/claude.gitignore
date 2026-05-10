@@ -1,0 +1,41 @@
+# ─────────────────────────────────────────────────────────────
+# .gitignore for ~/.claude/  — installed by claude-history skill.
+# Edit freely; the skill never overwrites your customisations.
+# ─────────────────────────────────────────────────────────────
+
+# Transient / cache — regenerated every session
+logs/
+cache/
+sessions/
+*.log
+*.tmp
+*.partial
+
+# Local-only overrides — machine-specific config that should NOT be
+# shared across machines or with teammates
+settings.local.json
+*.local.json
+.env
+.env.*
+
+# Secrets — never commit these. The secret-scanner will refuse,
+# but belt-and-braces.
+keys/
+tokens/
+*.pem
+*.key
+*.p12
+*.pfx
+*.gpg
+credentials.json
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~

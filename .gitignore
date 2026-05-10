@@ -1,0 +1,24 @@
+# Repo-level gitignore — for the claude-history skill repo itself.
+# (Not the gitignore that gets installed into the user's .claude folder —
+# that one lives in templates/claude.gitignore.)
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Logs / temp
+*.log
+*.tmp
+*.bak
+
+# Test artifacts
+.pytest_cache/
+.coverage
